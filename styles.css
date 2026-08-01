@@ -397,7 +397,7 @@ p {
 }
 
 .check-list li::before {
-  content: "•";
+  content: "\\2022";
   color: var(--accent-deep);
   margin-right: 10px;
 }
